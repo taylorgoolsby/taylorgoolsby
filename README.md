@@ -9,7 +9,3 @@ I am a full stack developer with 6+ years of professional experience.
 
 ## Accomplishments
 - Implemented LocalPay for PayRecs in JS, and the Q2 integration in python.
-
-## Portfolio
-
-Please see my pinned projects below.
